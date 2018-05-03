@@ -5,7 +5,7 @@ Camel routes can be tested in muliple ways. Usually we run them with a Spring co
 ```
 @RunWith(CamelSpringRunner.class)
 @BootstrapWith(CamelTestContextBootstrapper.class)
-@UseAdviceWith(value)
+@UseAdviceWith
 @ContextConfiguration(loader = AnnotationConfigContextLoader.class,
                       classes = { Test.ContextConfig.class })
 @DirtiesContext(classMode = DirtiesContext.ClassMode.AFTER_EACH_TEST_METHOD)
