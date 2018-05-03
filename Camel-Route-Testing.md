@@ -3,7 +3,7 @@
 Camel routes can be tested in muliple ways. Usually we run them with a Spring context defined like this
 
 ```
-@RunWith(CamelSpringJUnit4ClassRunner.class)
+@RunWith(CamelSpringRunner.class)
 @BootstrapWith(CamelTestContextBootstrapper.class)
 @UseAdviceWith(value)
 @ContextConfiguration(loader = AnnotationConfigContextLoader.class,
